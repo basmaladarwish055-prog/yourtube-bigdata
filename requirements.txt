@@ -1,0 +1,6 @@
+streamlit
+pandas
+numpy
+plotly
+pyarrow
+pyspark==4.2.1
